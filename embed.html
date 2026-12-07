@@ -455,7 +455,7 @@ footer a:hover { color: var(--text-muted); }
 <p style="font-size:var(--text-sm);color:var(--text-muted);margin-top:var(--space-1);">GPT-5.5 · Claude Sonnet 5 · Gemini 3.1 Pro</p>
 </div>
 <div class="header-meta">
-<span class="last-updated" id="lastUpdated">Updated: November 2, 2026</span>
+<span class="last-updated" id="lastUpdated">Updated: December 7, 2026</span>
 <button aria-label="Switch theme" class="theme-toggle" data-theme-toggle="">
 <svg fill="none" height="16" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="16"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"></path></svg>
 </button>
@@ -650,6 +650,97 @@ footer a:hover { color: var(--text-muted); }
 <div class="tab-panel" id="tab-changelog">
 <h2 class="section-title">Running Changelog</h2>
 <div class="changelog">
+<div class="changelog-entry">
+<span class="changelog-date">Dec 5</span>
+<div class="changelog-content">
+<div class="title"><span class="badge change anthropic">Anthropic</span> Joint Anthropic–OpenAI cryptography statement; post-quantum migration push (not a model-spec change)</div>
+<div class="detail">Anthropic’s newest dated newsroom item, <strong>December 5</strong>, is a joint statement with OpenAI: both labs separately found weaknesses in some widely used (non-post-quantum) cryptography while testing unreleased models, reported them to the US government, and are moving their own systems to post-quantum cryptography in the <strong>first half of 2027</strong>. A <strong>December 2</strong> joint statement (Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle) backs the government call to accelerate migration to NIST PQC standards. Both labs say they are tightening safeguards so models do not help develop attacks on widely used cryptography, so expect more refusals or blocks on crypto-attack prompts. No model, price, context or benchmark change. Action: put PQC/TLS inventory on the security roadmap. (<a href="https://www.anthropic.com/news/joint-statement-cryptography" rel="noopener" target="_blank">Joint statement on cryptography</a>, <a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography" rel="noopener" target="_blank">PQC joint statement</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Dec 4</span>
+<div class="changelog-content">
+<div class="title"><span class="badge new google">Google</span> Gemini 4 caching, mid-conversation system instructions, and Gemini 4 Live</div>
+<div class="detail">Google’s top-level <strong>December 4</strong> entry adds <strong>durable implicit caching</strong> for Gemini 4 models: evicted cache prefixes can sit in encrypted SSD storage for up to 12 hours at no extra storage fee, which should raise cache hit rates for long-prefix RAG and agent loops. Projects with an approved ZDR exception stay on in-memory caching. On <strong>December 3</strong>, the Interactions API added <code>system_input</code> steps in public preview, so agents can change system instructions and add or remove function tools mid-conversation without invalidating the prompt cache (<code>gemini-4-carbon</code>, <code>gemini-4-neon</code>, <code>gemini-4-hydrogen</code>). On <strong>December 2</strong>, <code>gemini-4-live</code> launched with optional <code>thinking_level</code> reasoning and async tool use, over 3x faster time to first audio than Gemini 3.8 Live at minimal thinking, and the same token pricing; <code>gemini-4-live-translate</code> covers 70+ languages. (<a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener" target="_blank">Gemini API changelog</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Dec 1</span>
+<div class="changelog-content">
+<div class="title"><span class="badge deprecation google">Google</span> Gemini 4 Argon folds into Carbon; Carbon/Argon standard pricing now $4/$20; 2.5 Pro/Flash auto-routing live</div>
+<div class="detail">Google’s <strong>December 1</strong> entry deprecates <code>gemini-4-argon</code>: starting <strong>December 15, 2026</strong>, requests automatically route to <code>gemini-4-carbon</code> at Carbon rates (same schema and rate limits). Carbon can spend more thinking tokens, so review <code>thinking_level</code>, <code>max_output_tokens</code> and client timeouts before then. Introductory Carbon/Argon pricing ended November 30. Standard rates are now <strong>$4.00 input / $20.00 output per 1M</strong> (thinking included) and $0.20 cached input, double the $2/$10 intro rate. As announced on <strong>November 2</strong>, <code>gemini-2.5-pro</code> now routes to <code>gemini-3.8-flash</code> and <code>gemini-2.5-flash</code> to <code>gemini-3.5-flash-lite</code>, with breaking changes (<code>thinking_level</code> replaces <code>thinking_budget</code>, sampling parameters and prefilled turns are removed, and <code>thought_signature</code> validation applies). <code>gemini-2.5-flash-lite</code> is unaffected. (<a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener" target="_blank">Gemini API changelog</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Dec 1</span>
+<div class="changelog-content">
+<div class="title"><span class="badge deprecation openai">OpenAI</span> gpt-realtime-2 and gpt-live-1 deprecated</div>
+<div class="detail">OpenAI’s deprecations table records a <strong>December 1, 2026 notice</strong> retiring <code>gpt-realtime-2</code> (replacement <code>gpt-realtime-2.1</code>) and <code>gpt-live-1</code> (replacement <code>gpt-live-1.1</code>), with shutdown on <strong>June 1, 2027</strong>. This matters for voice agents only; text and coding models are unaffected. (<a href="https://developers.openai.com/api/docs/deprecations/" rel="noopener" target="_blank">OpenAI deprecations</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Nov 19</span>
+<div class="changelog-content">
+<div class="title"><span class="badge new google">Google</span> Genie 4 GA; tool retrieval preview for large agent toolsets</div>
+<div class="detail">On <strong>November 19</strong>, Google made <code>genie-4</code> generally available on the Interactions API for real-time interactive world generation (24 fps video with stereo audio; $1.50 input / $9.00 text output / $17.50 video output per 1M tokens). The agent-relevant item is <strong>tool retrieval (preview)</strong>: mark tools with <code>defer_loading: true</code> and add a <code>tool_search</code> tool so Gemini loads function schemas on demand instead of sending the full tool set every request. It also works for remote MCP servers and with Gemini 3.6+ models. (<a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener" target="_blank">Gemini API changelog</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Nov 18</span>
+<div class="changelog-content">
+<div class="title"><span class="badge new google">Google</span> Gemini 4 Neon GA — $3/$15, 1M context, xhigh thinking; Office file slicing</div>
+<div class="detail">Google released <code>gemini-4-neon</code> on <strong>November 18</strong> for software engineering, knowledge work and science, at <strong>$3.00 / $15.00 per 1M</strong> input/output. It has a <strong>unified 1M-token context</strong>, long decode up to 1M tokens, and four thinking levels (<code>low</code>, <code>medium</code>, default <code>high</code>, <code>xhigh</code>). Google points to it as the faster, cheaper-per-turn option versus Carbon. The same entry lets apps pass Word, PowerPoint and Excel files directly and slice documents, spreadsheets, video and audio by page range, sheet, cell range or time interval, so RAG pipelines process and pay only for what they need. (<a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener" target="_blank">Gemini API changelog</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Nov 18</span>
+<div class="changelog-content">
+<div class="title"><span class="badge deprecation openai">OpenAI</span> GPT-5.4 / 5.2 / 5.4 mini lose fast and priority tiers under EU data residency</div>
+<div class="detail">OpenAI’s <strong>November 18, 2026 notice</strong> deprecates GPT-5.2, <strong>GPT-5.4</strong> and GPT-5.4 mini with EU data residency on <code>service_tier: fast</code> or <code>priority</code>, shutting down on <strong>January 11, 2027</strong>. The replacement is Standard processing (<code>service_tier: default</code>) on the same models, or the GPT-6.2 family. Base GPT-5.4 is not deprecated. EU-resident, latency-sensitive coding or agent workloads on GPT-5.4 should re-test latency on Standard or move to GPT-6.2. (<a href="https://developers.openai.com/api/docs/deprecations/" rel="noopener" target="_blank">OpenAI deprecations</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Nov 12</span>
+<div class="changelog-content">
+<div class="title"><span class="badge new google">Google</span> Gemini 4 Hydrogen GA — $1.50/$7.50, free tier, Antigravity default</div>
+<div class="detail">Google released <code>gemini-4-hydrogen</code> on <strong>November 12</strong> for everyday coding and agentic workflows. It is on the free tier and costs <strong>$1.50 / $7.50 per 1M</strong> input/output on paid tiers, adds an <code>xhigh</code> thinking level, and is now the default model for the Antigravity agent in Gemini Managed Agents. Migration guidance from Gemini 3.8 Flash is published. (<a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener" target="_blank">Gemini API changelog</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Nov 10</span>
+<div class="changelog-content">
+<div class="title"><span class="badge new google">Google</span> Gemini 4 Carbon GA (Google’s new top reasoning model); Gemini Decision 1 and Decisions API</div>
+<div class="detail">Google released <code>gemini-4-carbon</code> on <strong>November 10</strong>, calling it its most capable reasoning model, for agentic coding, multimodal knowledge work, scientific reasoning and cyber defense. It launched at intro pricing of $2/$10 per 1M through November 30, and standard rates are now $4/$20 (see Dec 1). On <strong>November 11</strong>, Google added <code>gemini-decision-1</code> and the Decisions API for calibrated binary, categorical and rubric decisions over text, images, audio, video and PDFs with zero output tokens, which suits routing, guardrails and eval graders. (<a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener" target="_blank">Gemini API changelog</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Nov 10</span>
+<div class="changelog-content">
+<div class="title"><span class="badge deprecation openai">OpenAI</span> gpt-image-2 deprecated in favor of gpt-image-2.6</div>
+<div class="detail">OpenAI’s <strong>November 10, 2026 notice</strong> deprecates <code>gpt-image-2</code> and <code>gpt-image-2-2026-04-21</code>, shutting down <strong>February 10, 2027</strong>. Replacements are <code>gpt-image-2.6-sunburst</code> or <code>gpt-image-2.6-flare</code>. Teams that just moved off gpt-image-1.x (Dec 1 shutdown) need a second migration. (<a href="https://developers.openai.com/api/docs/deprecations/" rel="noopener" target="_blank">OpenAI deprecations</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Nov 9</span>
+<div class="changelog-content">
+<div class="title"><span class="badge release anthropic">Anthropic</span> Claude Fable 5.2 and Mythos 5.2 — $8/$40, up to 30% faster, new benchmark highs</div>
+<div class="detail">Anthropic introduced <strong>Claude Fable 5.2</strong> (<code>claude-fable-5-2</code>) and <strong>Mythos 5.2</strong> on <strong>November 9</strong>. They are the same underlying model: Fable is generally available on all platforms, and Mythos requires the Cyber or Life Sciences Verification Programs. Pricing drops to <strong>$8 / $40 per 1M</strong> input/output. An optional fast mode (up to 2.5x faster generation) costs $16/$80, and output is up to 30% faster than 5.1. Company-reported scores: <strong>FrontierSWE v2 69.9%</strong> (Opus 5.5 62.3%, GPT-6 Astra 65.5%, Gemini 4 Carbon 61.2%), <strong>FrontierCode 2.0 49.1%</strong> at xhigh effort, <strong>OSWorld 2.1 89.3%</strong>, WANDR 82.1%, and HLE with tools 74.2%. Gemini 4 Carbon leads on AutomationBench (53.9% vs 51.4%). Anthropic still recommends <strong>Opus 5.5 as the daily driver</strong>, with Fable as advisor or orchestrator for the hardest work. The launch page does not state a context window. A new system card was published. Enterprise Frontier Safeguards (ZDR-compatible monitoring) is in private beta; other customers get 30-day retention for safety monitoring. Later newsroom items (IPO roadshow Nov 10, pricing Nov 18, closing Nov 20) are not model changes. (<a href="https://www.anthropic.com/claude-fable-and-mythos-5-2" rel="noopener" target="_blank">Anthropic launch</a>, <a href="https://www.anthropic.com/news" rel="noopener" target="_blank">Anthropic newsroom</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Nov 5</span>
+<div class="changelog-content">
+<div class="title"><span class="badge deprecation openai">OpenAI</span> gpt-5.5-cyber-preview deprecated</div>
+<div class="detail">OpenAI’s <strong>November 5, 2026 notice</strong> retires <code>gpt-5.5-cyber-preview</code> on <strong>February 1, 2027</strong>, pointing users to “the most capable cyber model available to you.” This only affects security-tooling pipelines. (<a href="https://developers.openai.com/api/docs/deprecations/" rel="noopener" target="_blank">OpenAI deprecations</a>)</div>
+</div>
+</div>
+<div class="changelog-entry">
+<span class="changelog-date">Nov 5</span>
+<div class="changelog-content">
+<div class="title"><span class="badge new google">Google</span> Omni 1.2 Flash video GA; tools can return Office, audio and video files; embedding preview routing</div>
+<div class="detail">On <strong>November 5</strong>, Google made <code>gemini-omni-1.2-flash</code> generally available (up to 15 s video generation, 30% lower video output price at $12 per 1M, doubled paid rate limits). <code>gemini-omni-1.1-flash</code> auto-routes to it from December 3. For agents and multimodal RAG, function responses can now return audio, video and Office/OpenDocument files, plus Files API URIs instead of inline bytes, and PPT/ODP/ODS input is added. On <strong>November 6</strong>, <code>gemini-embedding-2-preview</code> began routing to <code>gemini-embedding-2</code> (same embedding space, so no re-indexing). On <strong>November 4</strong>, voice remixing came to Gemini 3.8 TTS. On <strong>November 2</strong>, Google announced the Gemini 2.5 Pro/Flash deprecations that took effect Dec 1. (<a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener" target="_blank">Gemini API changelog</a>)</div>
+</div>
+</div>
 <div class="changelog-entry">
 <span class="changelog-date">Oct 30</span>
 <div class="changelog-content">
@@ -1251,6 +1342,17 @@ footer a:hover { color: var(--text-muted); }
 <!-- Tab: Deprecations -->
 <div class="tab-panel" id="tab-deprecations">
 <h2 class="section-title">Upcoming Deprecations &amp; Deadlines</h2>
+<div class="deprecation-banner">
+<h3>New since Nov 2 — December 15, 2026 → June 1, 2027</h3>
+<ul>
+<li><strong>gemini-4-argon</strong> — deprecated Dec 1; from Dec 15, 2026 requests route to <code>gemini-4-carbon</code> at Carbon rates ($4/$20 per 1M). Review thinking_level, max_output_tokens and timeouts. (<a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener" target="_blank">Gemini API changelog</a>)</li>
+<li><strong>gemini-2.5-pro / gemini-2.5-flash</strong> — routing live since Dec 1, 2026 to <code>gemini-3.8-flash</code> / <code>gemini-3.5-flash-lite</code>, with breaking API changes. Update model strings. (<a href="https://ai.google.dev/gemini-api/docs/changelog" rel="noopener" target="_blank">Gemini API changelog</a>)</li>
+<li><strong>GPT-5.2, GPT-5.4, GPT-5.4 mini with EU data residency on fast/priority tiers</strong> — shut down Jan 11, 2027. Use <code>service_tier: default</code> or GPT-6.2. (<a href="https://developers.openai.com/api/docs/deprecations/" rel="noopener" target="_blank">OpenAI deprecations</a>)</li>
+<li><strong>gpt-5.5-cyber-preview</strong> — shut down Feb 1, 2027. (<a href="https://developers.openai.com/api/docs/deprecations/" rel="noopener" target="_blank">OpenAI deprecations</a>)</li>
+<li><strong>gpt-image-2</strong> — shut down Feb 10, 2027. Migrate to <code>gpt-image-2.6-sunburst</code> or <code>gpt-image-2.6-flare</code>. (<a href="https://developers.openai.com/api/docs/deprecations/" rel="noopener" target="_blank">OpenAI deprecations</a>)</li>
+<li><strong>gpt-realtime-2 / gpt-live-1</strong> — shut down Jun 1, 2027. Migrate to <code>gpt-realtime-2.1</code> / <code>gpt-live-1.1</code>. (<a href="https://developers.openai.com/api/docs/deprecations/" rel="noopener" target="_blank">OpenAI deprecations</a>)</li>
+</ul>
+</div>
 <div class="deprecation-banner">
 <h3>OpenAI — October 31 → November 30, 2026</h3>
 <ul>
